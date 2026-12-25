@@ -1,2 +1,12 @@
-# reality-angel
-REALITY / ANGEL — experimental CRT image and audio signal laboratory.
+# REALITY / ANGEL
+A browser-local, dual-mode CRT image and audio laboratory.
+- F1 / F2 switch modes. Fullscreen button or F11.
+- REALITY: upload/drop an image, change presets and controls, inspect histogram and channel metrics, export PNG. Processing is capped at 1050 pixels on the longest edge.
+- ANGEL: load local audio, play/pause, or enable microphone (HTTPS and permission required). Inspect live FFT, waveform, spectrogram and frequency bands. Demo is silent synthetic visualization, not recorded audio. Type help in the terminal.
+- The two user-supplied reference images are bundled as visual samples. All file processing happens locally.
+
+## GitHub Pages
+Push this directory to a GitHub repository's main branch. Open Settings > Pages and select GitHub Actions as the source. The included workflow publishes dist/.
+For local use, open dist/index.html, or serve dist/ over HTTP. Microphone requires a secure context (HTTPS or localhost).
+
+No dependencies or API keys.
