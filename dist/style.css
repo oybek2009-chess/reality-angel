@@ -16,3 +16,27 @@ body:not(.no-crt) .imageview::after,body:not(.no-crt) .angel-visual::after{conte
 @media(max-width:1150px){.reality{grid-template-columns:205px minmax(0,1fr)}.monitor{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);align-items:center}.monitor .paneltitle{grid-column:1/-1}.monitor .refmacro{grid-row:span 3}.monitor #mapCanvas{height:100px}.angel-top{grid-template-columns:minmax(0,1fr) 270px}.headright #clock{display:none}.brand small{display:none}.angel-bottom{grid-template-columns:1fr 1fr}.signal-log{grid-column:1/-1}}
 @media(max-width:760px){.shell{padding:8px;gap:9px}header{border-radius:19px;flex-wrap:wrap;justify-content:center}.brand{margin-right:auto;font-size:15px}.headright{margin-left:auto;order:1}nav{order:2;width:100%}nav button{flex:1;min-width:0}.reality{display:flex;flex-direction:column}.reality-center,.side,.monitor{width:100%}.reality-center{order:-1}.heroTitle{flex-wrap:wrap}.imageview{height:210px}.side{display:grid;grid-template-columns:1fr 1fr;gap:9px}.side .paneltitle,.side .sectionlabel,.presets,.sidefoot{grid-column:1/-1}.sidefoot{grid-template-columns:repeat(3,1fr)}.sidefoot .primary{grid-column:auto}.monitor{display:flex}.monitor #mapCanvas{height:200px}.realbottom,.angel-top,.angel-middle,.angel-bottom{grid-template-columns:1fr}.angel-visual{min-height:240px}.angel-aside{gap:8px}.angel-middle canvas{height:130px}.signal-log{grid-column:auto}footer{border-radius:12px;flex-wrap:wrap;font-size:9px}footer span:nth-child(3){display:none}.stage-controls span{display:none}.paneltitle{white-space:normal}.brand .dim{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Compact desktop workspace: fit controls and plots into a typical laptop viewport. */
+@media(min-width:1151px){
+.angel-aside{display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:7px 8px}
+.angel-aside>.paneltitle,.angel-aside>.seek,.angel-aside>.sectionlabel,.angel-aside>dl,.angel-aside>p{grid-column:1/-1}
+.angel-aside>.action-pair{grid-column:1/-1}
+.angel-aside .audio-controls{gap:4px}.angel-aside .audio-controls button{padding:5px;font-size:10px;min-width:0}
+.angel-aside dl{grid-template-columns:1fr auto 1fr auto;gap:8px 6px}
+.angel-aside dl dt:nth-of-type(2n){padding-left:8px}
+.angel-aside .range{font-size:9px}.angel-aside .upload,.angel-aside>button{font-size:11px;padding:7px 4px}
+.angel-top{min-height:0}.angel-visual{min-height:310px}
+}
+@media(min-width:1151px) and (max-height:1050px){
+.shell{padding:10px 14px 8px;gap:10px}.reality,.reality-center,.imagepair,.realbottom,.angel,.angel-top,.angel-middle,.angel-bottom{gap:10px}
+.panel{padding:10px}.side{gap:6px}.side .range{gap:1px}.side .range input{height:18px}
+.sidefoot{grid-template-columns:1fr 1fr 1fr}.sidefoot .primary{grid-column:auto}
+.imageview{height:clamp(145px,calc((100dvh - 410px)/2),280px)}
+.monitor #mapCanvas{height:clamp(100px,17vh,170px)}
+.angel-visual{min-height:260px}.angel-middle canvas{height:clamp(70px,11vh,130px)}
+.terminal #terminalLog{height:76px}.band{margin:4px 0}.angel-bottom .paneltitle{padding-bottom:6px}
+.angel-aside{gap:5px 8px}.angel-aside .range input{height:18px}
+.angel-aside>.sectionlabel{margin-top:1px}.angel-aside p{font-size:10px}
+}
+@media(min-width:1151px) and (max-height:780px){.imagepair{grid-template-columns:1fr 1fr}.imageview{height:33vh}.angel-visual{min-height:220px}.angel-middle canvas{height:80px}.terminal #terminalLog{height:59px}.side .range input{height:16px}}

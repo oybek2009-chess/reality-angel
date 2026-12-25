@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id), ctx=id=>$(id).getContext("2d"), clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 let isComparing=false, frozen=false, lastAudioFrame=0; let mode="reality", preset="crt", source=null, sourceCrop=null, sourceLabel="REFERENCE_01", framePending=false;
-function setMode(m){mode=m;document.body.dataset.mode=m;$("reality").hidden=m!=="reality";$("angel").hidden=m!=="angel";$("rTab").classList.toggle("selected",m==="reality");$("aTab").classList.toggle("selected",m==="angel");if(m==="reality"){stopMic();requestRender()}}
+function setMode(m){if(m!==mode)window.scrollTo(0,0);mode=m;document.body.dataset.mode=m;$("reality").hidden=m!=="reality";$("angel").hidden=m!=="angel";$("rTab").classList.toggle("selected",m==="reality");$("aTab").classList.toggle("selected",m==="angel");if(m==="reality"){stopMic();requestRender()}}
 $("rTab").onclick=()=>setMode("reality");$("aTab").onclick=()=>setMode("angel");
 document.addEventListener("keydown",e=>{if(e.key==="F1"||e.key==="F2"){e.preventDefault();setMode(e.key==="F1"?"reality":"angel")}if(e.key==="F11"){e.preventDefault();fullscreen()}});
 async function fullscreen(){try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){console.warn(e)}}$("full").onclick=fullscreen;
