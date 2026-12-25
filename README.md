@@ -1,4 +1,4 @@
-# R/A Signal Lab · v3.1
+# R/A Signal Lab · v3.2
 A browser-only image and audio workstation with a Liquid Glass interface inspired by the author's **Kayfiyat** project. No files are sent to a server.
 
 [Open the live project](https://oybek2009-chess.github.io/reality-angel/)

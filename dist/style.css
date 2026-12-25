@@ -40,3 +40,7 @@ body:not(.no-crt) .imageview::after,body:not(.no-crt) .angel-visual::after{conte
 .angel-aside>.sectionlabel{margin-top:1px}.angel-aside p{font-size:10px}
 }
 @media(min-width:1151px) and (max-height:780px){.imagepair{grid-template-columns:1fr 1fr}.imageview{height:33vh}.angel-visual{min-height:220px}.angel-middle canvas{height:80px}.terminal #terminalLog{height:59px}.side .range input{height:16px}}
+
+/* Keep the original angel wings in the visible artwork crop. */
+.angel-art{background-position:center,center 19%;background-size:100% 100%,100% auto}
+@media(min-width:1151px) and (max-height:1050px){.imageview{height:clamp(140px,calc((100dvh - 470px)/2),260px)}.side{gap:5px}.side .range input{height:16px}.angel-aside .audio-controls{grid-column:2;grid-row:3}.angel-aside>.seek{grid-row:4}.heroTitle{min-height:40px}.histogram canvas{height:75px}}
