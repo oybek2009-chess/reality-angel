@@ -1,18 +1,16 @@
-# REALITY / ANGEL
-A browser-local, dual-mode CRT image and audio laboratory.
-- F1 / F2 switch modes. Fullscreen button or F11.
-- REALITY: upload/drop an image, change presets and controls, inspect histogram and channel metrics, export PNG. Processing is capped at 1800 pixels on the longest edge.
-- ANGEL: load local audio, play/pause, or enable microphone (HTTPS and permission required). Inspect live FFT, waveform, spectrogram and frequency bands. Demo is silent synthetic visualization, not recorded audio. Type help in the terminal.
-- The two user-supplied reference images are bundled as visual samples. All file processing happens locally.
+# R/A Signal Lab · v3.0
+A browser-only image and audio workstation with a Liquid Glass interface inspired by the author's **Kayfiyat** project. No files are sent to a server.
 
-## GitHub Pages
-Push this directory to a GitHub repository's main branch. Open Settings > Pages and select GitHub Actions as the source. The included workflow publishes dist/.
-For local use, open dist/index.html, or serve dist/ over HTTP. Microphone requires a secure context (HTTPS or localhost).
+[Open the live project](https://oybek2009-chess.github.io/reality-angel/)
 
-No dependencies or API keys.
+## REALITY (F1)
+Load, drop or paste an image. Choose six effect presets, tune glitch, scanlines, pixel size, exposure, saturation, contrast and noise. Undo/redo and randomize effects; drag the A/B divider to compare with the original. Inspect RGB histogram, luminance, channel levels, palette and signal map. Export PNG/JPEG/WebP or an analysis JSON. Image processing is capped at 1800 pixels on the long edge for responsiveness.
 
-## Version 2.0
-- A/B wipe comparison, fit/fill view, exposure control, dithering, 1800px processing limit, source palette and luminance map.
-- CRT overlay toggle, accessible focus states, improved compact layout.
-- Log-frequency spectrum and spectrogram, visualization intensity, freeze/resume, loop, stop, and PNG capture of signal graphs.
-- Terminal command history (Up/Down), freeze, capture, loop commands.
+## ANGEL (F2)
+Load local audio or enable the microphone (HTTPS and permission required; no microphone playback). Seek, loop, control volume, freeze visualizations, choose wave/bars/orbit, adjust FFT size and smoothing; view FFT, spectrogram, waveform, frequency bands and dBFS. Capture PNG graphs and art or export telemetry JSON. The silent demo is synthetic visualization only. Type `help` into the terminal for commands.
+
+## Controls
+F1 / F2 switches modes; F11 or the fullscreen button enters fullscreen where supported. CRT is optional and scoped to the artwork. Glass transparency can be toggled. Responsive layout works on smaller screens through natural page scrolling.
+
+## Development
+Serve `dist/` with any static HTTP server. GitHub Actions publishes it to GitHub Pages. No dependencies or backend.
