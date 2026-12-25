@@ -10,7 +10,7 @@
 
 [**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [SPACE](https://oybek2009-chess.github.io/reality-angel/?mode=space)
 
-![Version](https://img.shields.io/badge/version-4.0-84e9f5?style=flat-square)
+![Version](https://img.shields.io/badge/version-4.1-84e9f5?style=flat-square)
 ![Browser](https://img.shields.io/badge/platform-browser-161e2a?style=flat-square)
 ![Privacy](https://img.shields.io/badge/processing-local-84d9b3?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-f4b2d6?style=flat-square)
@@ -30,7 +30,7 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 ## REALITY — optical laboratory
 
 - Six core presets: CRT, RGB shift, pixel array, monochrome, dithering, original.
-- Eight additional presets: posterize, thermal, edge map, negative, crimson pixel, threshold, ASCII, halftone.
+- Nine additional presets: posterize, thermal, edge map, negative, crimson pixel, threshold, ASCII, halftone, archive smear.
 - Thirteen adjustable optical parameters, including hue, gamma, chromatic shift, vignette and solarization.
 - Local image upload, clipboard paste and drag-and-drop; interactive A/B comparison; undo/redo; randomize.
 - Source RGB histogram, average luminance and contrast, color palette with hex copying, luminance map.
@@ -56,6 +56,7 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 | Projection | Generated voxel structures and stylized floor shadows (not QR codes) |
 | Diagnostics | Current image statistics and luminance-driven circuit geometry |
 | Void | Procedural particle field and optical rings |
+| Biosphere | Layered procedural clouds, luminance terrain and water plane |
 
 Drag to orbit, scroll to zoom, or use the arrow keys. Adjust depth, light, speed, density, grid and lighting palette. Freeze or export the current scene as PNG.
 
