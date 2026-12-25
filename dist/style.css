@@ -34,3 +34,6 @@ button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);backg
 @media(max-height:750px) and (min-width:621px){.side .orb{height:62px}.side .drop{padding:5px}.side button,.side .upload{min-height:24px;padding:4px 6px}.side .range input{margin:4px 0}.side .sectionlabel{padding:4px 0}.angel-aside .range input{margin:4px 0}.angel-aside .sectionlabel{padding:3px 0}.angel-aside button,.angel-aside .upload{min-height:24px;padding:4px 6px}}
 @media(max-width:620px){#crtToggle{display:none}.heroTitle{flex-wrap:wrap}.hero-tools{width:100%;justify-content:flex-start}.heroTitle h1{font-size:38px}.sidefoot{flex-wrap:wrap}.sidefoot button{flex:1}.stage-controls{gap:3px}.stage-controls span{max-width:80px}.stage-controls button{padding:3px;font-size:9px;min-width:0!important}.angel-aside .audio-controls{grid-column:1/-1}.angel-aside .range{min-width:0}.paneltitle{font-size:10px}.axis{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.side .orb{min-height:55px;flex-shrink:0}
+.side .drop,.side .range,.side .presets,.side .sectionlabel,.side .upload{flex-shrink:0}
+#mapCanvas{flex:1 0 80px}
