@@ -1,16 +1,88 @@
-# R/A Signal Lab · v3.2
-A browser-only image and audio workstation with a Liquid Glass interface inspired by the author's **Kayfiyat** project. No files are sent to a server.
+<div align="center">
 
-[Open the live project](https://oybek2009-chess.github.io/reality-angel/)
+<a href="https://oybek2009-chess.github.io/reality-angel/">
+  <img src="dist/assets/social-cover.jpg" width="100%" alt="R/A Signal Lab: REALITY, ANGEL and SPACE"/>
+</a>
 
-## REALITY (F1)
-Load, drop or paste an image. Choose six effect presets, tune glitch, scanlines, pixel size, exposure, saturation, contrast and noise. Undo/redo and randomize effects; drag the A/B divider to compare with the original. Inspect RGB histogram, luminance, channel levels, palette and signal map. Export PNG/JPEG/WebP or an analysis JSON. Image processing is capped at 1800 pixels on the long edge for responsiveness.
+# R/A SIGNAL LAB
 
-## ANGEL (F2)
-Load local audio or enable the microphone (HTTPS and permission required; no microphone playback). Seek, loop, control volume, freeze visualizations, choose wave/bars/orbit, adjust FFT size and smoothing; view FFT, spectrogram, waveform, frequency bands and dBFS. Capture PNG graphs and art or export telemetry JSON. The silent demo is synthetic visualization only. Type `help` into the terminal for commands.
+**An experimental optical, acoustic and spatial workstation for the browser.**
 
-## Controls
-F1 / F2 switches modes; F11 or the fullscreen button enters fullscreen where supported. CRT is optional and scoped to the artwork. Glass transparency can be toggled. Responsive layout works on smaller screens through natural page scrolling.
+[**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [SPACE](https://oybek2009-chess.github.io/reality-angel/?mode=space)
 
-## Development
-Serve `dist/` with any static HTTP server. GitHub Actions publishes it to GitHub Pages. No dependencies or backend.
+![Version](https://img.shields.io/badge/version-4.0-84e9f5?style=flat-square)
+![Browser](https://img.shields.io/badge/platform-browser-161e2a?style=flat-square)
+![Privacy](https://img.shields.io/badge/processing-local-84d9b3?style=flat-square)
+![Dependencies](https://img.shields.io/badge/dependencies-zero-f4b2d6?style=flat-square)
+
+</div>
+
+## A signal becomes an environment
+
+R/A translates pixels and frequencies into expressive visual systems. The interface combines the author's **Kayfiyat** Liquid Glass approach with original CRT-inspired optics, dimensional signal spaces, and restrained, responsive lighting. All effects are computed in the browser.
+
+| Workspace | Purpose |
+| --- | --- |
+| **REALITY** / F1 | Manipulate images, inspect their pixels, and export the result. |
+| **ANGEL** / F2 | Explore live microphone or local audio with analytical and artistic visualizations. |
+| **SPACE** / F3 | Orbit procedural 3D environments driven by images, sound, or generated geometry. |
+
+## REALITY — optical laboratory
+
+- Six core presets: CRT, RGB shift, pixel array, monochrome, dithering, original.
+- Eight additional presets: posterize, thermal, edge map, negative, crimson pixel, threshold, ASCII, halftone.
+- Thirteen adjustable optical parameters, including hue, gamma, chromatic shift, vignette and solarization.
+- Local image upload, clipboard paste and drag-and-drop; interactive A/B comparison; undo/redo; randomize.
+- Source RGB histogram, average luminance and contrast, color palette with hex copying, luminance map.
+- Export image to PNG / JPEG / WebP, source analysis JSON, ASCII text or reusable JSON effect recipe. Import a saved recipe.
+- Image processing is capped at 1800 pixels on the long edge.
+
+## ANGEL — acoustic laboratory
+
+- Local audio playback, seeking, loop, volume and microphone analysis (permission required, no microphone playback).
+- FFT resolution from 1024 to 8192, adjustable smoothing, spectral bars, scrolling spectrogram, oscilloscope and band telemetry.
+- Artistic Wave, Bars, Orbit, Ribbon and Dust modes; freeze and capture.
+- Peak, RMS, dominant frequency and dBFS readouts; telemetry JSON export.
+- A local command shell with history. Type `help` to discover commands, including `fft 4096`, `viz ribbon`, `space`, `status` and `capture`.
+- A synthetic, **silent** visual demo when no audio file or microphone is active; it is not a recording.
+
+## SPACE — spatial engine
+
+| Scene | Data / geometry |
+| --- | --- |
+| Atmosphere | Procedural 3D cloud particles, perspective chamber and ambient light |
+| Relief | Current image's luminance projected into a 3D mesh |
+| Score | Live or demo frequency history rendered as a dimensional waterfall |
+| Projection | Generated voxel structures and stylized floor shadows (not QR codes) |
+| Diagnostics | Current image statistics and luminance-driven circuit geometry |
+| Void | Procedural particle field and optical rings |
+
+Drag to orbit, scroll to zoom, or use the arrow keys. Adjust depth, light, speed, density, grid and lighting palette. Freeze or export the current scene as PNG.
+
+## Appearance
+
+Liquid Glass is enabled at startup. Switch to a simpler opaque interface when desired. Choose adaptive, cyan, rose, crimson, amber, monochrome or void palettes; adjust reflection and ambient motion. The visual engine honors the system's reduced-motion preference for ambient animation.
+
+## Run locally
+
+```sh
+git clone https://github.com/oybek2009-chess/reality-angel.git
+cd reality-angel
+python -m http.server 8080 --directory dist
+```
+
+Open `http://localhost:8080`. The public deployment is served by GitHub Pages; microphone access requires HTTPS or a trusted local context.
+
+## Architecture
+
+- HTML, CSS and modern JavaScript; no build step or external runtime dependencies.
+- Canvas 2D pixel operations, Web Audio API analysis, and a custom perspective projection renderer with camera orbit.
+- Responsive interface with keyboard shortcuts, adaptive layout and local file exports.
+- No backend, file uploads to a server, or audio recording. Media and signal processing stay in your browser.
+- `dist/index.html` — interface and metadata
+- `dist/style.css` — adaptive glass materials and layout
+- `dist/app.js` — image, audio and spatial engines
+- `dist/assets/` — demonstration artwork and social cover
+
+**Developed by [oybek2009-chess](https://github.com/oybek2009-chess).** The original user-provided visual references informed the creative direction; the new spatial scenes and effects are independent implementations.
+
