@@ -6,11 +6,11 @@
 
 # R/A SIGNAL LAB
 
-**An experimental optical, acoustic and spatial workstation for the browser.**
+**An experimental optical, acoustic and spatial workstation for the browser, with a complete visual reference archive.**
 
-[**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [SPACE](https://oybek2009-chess.github.io/reality-angel/?mode=space)
+[**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [SPACE](https://oybek2009-chess.github.io/reality-angel/?mode=space) · [ARCHIVE](https://oybek2009-chess.github.io/reality-angel/?mode=archive)
 
-![Version](https://img.shields.io/badge/version-4.1-84e9f5?style=flat-square)
+![Version](https://img.shields.io/badge/version-4.2-84e9f5?style=flat-square)
 ![Browser](https://img.shields.io/badge/platform-browser-161e2a?style=flat-square)
 ![Privacy](https://img.shields.io/badge/processing-local-84d9b3?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-f4b2d6?style=flat-square)
@@ -26,6 +26,7 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 | **REALITY** / F1 | Manipulate images, inspect their pixels, and export the result. |
 | **ANGEL** / F2 | Explore live microphone or local audio with analytical and artistic visualizations. |
 | **SPACE** / F3 | Orbit procedural 3D environments driven by images, sound, or generated geometry. |
+| **ARCHIVE** / F4 | Browse and use all nine supplied visual references. |
 
 ## REALITY — optical laboratory
 
@@ -60,9 +61,13 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 
 Drag to orbit, scroll to zoom, or use the arrow keys. Adjust depth, light, speed, density, grid and lighting palette. Freeze or export the current scene as PNG.
 
+## ARCHIVE — complete visual reference library
+
+All nine original user-supplied WebP images are included unchanged: cloud chamber, layered biosphere, black field, archive poster, ASCII archive, crimson pixel graphics, spatial score, voxel projection and circuit atlas. Browse each image in an uncropped preview, expand to a full-size viewer, download the exact source, send it into REALITY for effects, use it as ANGEL's visual background, or explore its image luminance as a 3D relief. The supplied score is a silent visual reference only. All images remain individual assets under `dist/assets/archive/`.
+
 ## Appearance
 
-Liquid Glass is enabled at startup. Switch to a simpler opaque interface when desired. Choose adaptive, cyan, rose, crimson, amber, monochrome or void palettes; adjust reflection and ambient motion. The visual engine honors the system's reduced-motion preference for ambient animation.
+Liquid Glass is enabled at startup. All interface panels and controls use exact square 90-degree corners, retaining translucency, reflections and lighting. Switch to a simpler opaque interface when desired. Choose adaptive, cyan, rose, crimson, amber, monochrome or void palettes; adjust reflection and ambient motion. The visual engine honors the system's reduced-motion preference for ambient animation.
 
 ## Run locally
 
