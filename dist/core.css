@@ -71,3 +71,11 @@ body[data-mode=core]{--accent:#e9e7df;--a:216,218,210;--bg:#121410;--tint:rgba(2
 .cp-tile canvas{image-rendering:pixelated}
 .cp-slot canvas{width:45px;height:45px}
 @media(max-width:600px){.cp-photo-params{grid-template-columns:repeat(2,minmax(0,1fr))}.cp-photo-dialog{padding:10px}.cp-photo-grid{gap:5px}.cp-photo-inputs>*{flex:1 1 42%}#cpAvatar{width:min(94%,350px);height:auto}}
+.cp-face-guide{position:relative;width:min(100%,280px);margin:7px auto 0;aspect-ratio:1}
+.cp-face-guide #cpPhotoSource{width:100%;margin:0;height:100%}
+.cp-face-frame{position:absolute;left:23%;top:15%;width:54%;height:68%;border:1px dashed #c6f6d5;pointer-events:none;box-shadow:0 0 0 100vmax #00000010;overflow:visible}
+.cp-face-frame i{position:absolute;left:0;right:0;top:43%;border-top:1px dotted #d9f6e2a0}
+.cp-face-guide{overflow:hidden}
+.cp-photo-preview-tabs{display:flex;gap:5px;margin-top:7px}.cp-photo-preview-tabs button{flex:1;font-size:10px}
+#cpAutoFit{display:block;width:100%;margin-top:7px;font-size:10px}
+.cp-source-actions #cpFaceMode{font-size:10px}

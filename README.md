@@ -10,7 +10,7 @@
 
 [**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [CORE PACK](https://oybek2009-chess.github.io/reality-angel/?mode=core)
 
-![Version](https://img.shields.io/badge/version-5.2-84e9f5?style=flat-square)
+![Version](https://img.shields.io/badge/version-5.3-84e9f5?style=flat-square)
 ![Browser](https://img.shields.io/badge/platform-browser-161e2a?style=flat-square)
 ![Privacy](https://img.shields.io/badge/processing-local-84d9b3?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-f4b2d6?style=flat-square)
@@ -59,8 +59,9 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 
 - Import an image locally or capture a frame with a user-enabled camera (HTTPS and permission required). No microphone, uploads, or face recognition.
 - Interactive square crop, zoom, horizontal/vertical positioning, 32–128 pixel detail, 16–128 adaptive colors, contrast, dithering and color styles.
-- Create a native 128 × 128 pixel portrait, or sample individual colors from the reference and apply them to the editable character. Facial geometry is customized manually, not inferred from the photo.
-- Switch between character and portrait; save either locally or export PNG/JSON. Shared character links omit image data. Camera tracks stop on capture, closing the editor or leaving the page.
+- Create a matched, editable 128 × 128 character using a simplified 32 × 32 indexed face reference and sampled hair, skin, eye and clothing colors. Auto-fit suggests face alignment (native face localization when supported, local color-based fallback otherwise); adjust crop and zoom manually for best results. This is an artistic approximation, not identity recognition or full-body reconstruction.
+- Live matched-character and portrait previews; optional Photo Face toggle and manual facial-feature editing. A separate pixel portrait workflow remains available.
+- Switch between character and portrait; save either locally or export PNG/JSON. Shared character links omit both portrait and face-reference image data; local saves and JSON exports preserve them. Camera tracks stop on capture, closing the editor or leaving the page.
 
 ## Appearance
 
