@@ -10,7 +10,7 @@
 
 [**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [CORE PACK](https://oybek2009-chess.github.io/reality-angel/?mode=core)
 
-![Version](https://img.shields.io/badge/version-5.1-84e9f5?style=flat-square)
+![Version](https://img.shields.io/badge/version-5.2-84e9f5?style=flat-square)
 ![Browser](https://img.shields.io/badge/platform-browser-161e2a?style=flat-square)
 ![Privacy](https://img.shields.io/badge/processing-local-84d9b3?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-f4b2d6?style=flat-square)
@@ -48,12 +48,19 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 
 ## CORE PACK — pixel identity workshop
 
-- Fifteen visual categories with 100 procedurally rendered variants each (1,500 catalog entries): hair, face, skin tone, eyes, brows, nose, lips, body, tops, bottoms, opaque base layers, footwear, headwear, eyewear and accessories.
+- Fifteen visual categories with 100 individually rendered variants each (1,500 catalog entries; raster output uniqueness tested against the default character): hair, face, skin tone, eyes, brows, nose, lips, body, tops, bottoms, opaque base layers, footwear, headwear, eyewear and accessories.
 - Searchable preview tiles, independent color controls, four palettes, background choice, outline and random character generator.
 - Optional self-entered identity fields, including age, gender, nationality, ethnicity, heritage, country, interests and biography. No traits inferred from identity.
-- Automatic local draft and up to 35 saved character slots; PNG (640 × 960), reversible JSON and appearance-only ASCII/NFO exports; JSON import.
+- Automatic local draft and up to 35 saved character slots; PNG (128 × 128), reversible JSON and appearance-only ASCII/NFO exports; JSON import.
 - Shareable URL with appearance encoded in the fragment. Profile information is excluded unless explicitly opted in. Data remains on the device by default.
-- Original pixel artwork generated in Canvas, inspired by monochrome terminal and NFO aesthetics.
+- Native 128 × 128 integer-raster pixel artwork generated in Canvas, inspired by monochrome terminal and NFO aesthetics.
+
+### Photo and camera studio
+
+- Import an image locally or capture a frame with a user-enabled camera (HTTPS and permission required). No microphone, uploads, or face recognition.
+- Interactive square crop, zoom, horizontal/vertical positioning, 32–128 pixel detail, 16–128 adaptive colors, contrast, dithering and color styles.
+- Create a native 128 × 128 pixel portrait, or sample individual colors from the reference and apply them to the editable character. Facial geometry is customized manually, not inferred from the photo.
+- Switch between character and portrait; save either locally or export PNG/JSON. Shared character links omit image data. Camera tracks stop on capture, closing the editor or leaving the page.
 
 ## Appearance
 
