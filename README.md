@@ -10,7 +10,7 @@
 
 [**Launch the laboratory ↗**](https://oybek2009-chess.github.io/reality-angel/) · [REALITY](https://oybek2009-chess.github.io/reality-angel/?mode=reality) · [ANGEL](https://oybek2009-chess.github.io/reality-angel/?mode=angel) · [CORE PACK](https://oybek2009-chess.github.io/reality-angel/?mode=core)
 
-![Version](https://img.shields.io/badge/version-5.0-84e9f5?style=flat-square)
+![Version](https://img.shields.io/badge/version-5.1-84e9f5?style=flat-square)
 ![Browser](https://img.shields.io/badge/platform-browser-161e2a?style=flat-square)
 ![Privacy](https://img.shields.io/badge/processing-local-84d9b3?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-zero-f4b2d6?style=flat-square)
