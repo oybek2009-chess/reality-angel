@@ -63,6 +63,9 @@ R/A translates pixels and frequencies into expressive visual systems. The interf
 - Live matched-character and portrait previews; optional Photo Face toggle and manual facial-feature editing. A separate pixel portrait workflow remains available.
 - Switch between character and portrait; save either locally or export PNG/JSON. Shared character links omit both portrait and face-reference image data; local saves and JSON exports preserve them. Camera tracks stop on capture, closing the editor or leaving the page.
 
+
+For best results, use a clear, front-facing photo and align the eyes and jaw with the face guide before creating the character. Camera permissions are requested only when the camera is opened.
+
 ## Appearance
 
 Liquid Glass is enabled at startup. All interface panels and controls use exact square 90-degree corners, retaining translucency, reflections and lighting. Switch to a simpler opaque interface when desired. Choose adaptive, cyan, rose, crimson, amber, monochrome or void palettes; adjust reflection and ambient motion. The visual engine honors the system's reduced-motion preference for ambient animation.
